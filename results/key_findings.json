@@ -1,0 +1,94 @@
+{
+  "outcome": "A - clean intended-regime replication followed by systematic departure",
+  "boundary_lph": 523.1,
+  "classification_rule": "noncavitating if Q < 523.1 L/h; cavitating otherwise",
+  "metrics": [
+    {
+      "population": "noncavitating",
+      "n_tests": 10,
+      "mae_m": 1.8692726526350385,
+      "mape_pct": 5.627501675783716,
+      "rmse_m": 2.016582695335288,
+      "mean_residual_m": 1.8692726526350385
+    },
+    {
+      "population": "cavitating",
+      "n_tests": 7,
+      "mae_m": 46.217339095799254,
+      "mape_pct": 39.525996537675084,
+      "rmse_m": 47.20872860676417,
+      "mean_residual_m": 46.217339095799254
+    },
+    {
+      "population": "all_tests",
+      "n_tests": 17,
+      "mae_m": 20.1302411880556,
+      "mape_pct": 19.58570544244487,
+      "rmse_m": 30.332776345787924,
+      "mean_residual_m": 20.1302411880556
+    }
+  ],
+  "threshold_classification_sensitivity": [
+    {
+      "population": "noncavitating",
+      "n_tests": 10,
+      "mae_m": 1.8692726526350385,
+      "mape_pct": 5.627501675783716,
+      "rmse_m": 2.016582695335288,
+      "mean_residual_m": 1.8692726526350385,
+      "classification": "protocol: Q >= 523.1 cavitating"
+    },
+    {
+      "population": "cavitating",
+      "n_tests": 7,
+      "mae_m": 46.217339095799254,
+      "mape_pct": 39.525996537675084,
+      "rmse_m": 47.20872860676417,
+      "mean_residual_m": 46.217339095799254,
+      "classification": "protocol: Q >= 523.1 cavitating"
+    },
+    {
+      "population": "all_tests",
+      "n_tests": 17,
+      "mae_m": 20.1302411880556,
+      "mape_pct": 19.58570544244487,
+      "rmse_m": 30.332776345787924,
+      "mean_residual_m": 20.1302411880556,
+      "classification": "protocol: Q >= 523.1 cavitating"
+    },
+    {
+      "population": "noncavitating",
+      "n_tests": 11,
+      "mae_m": 4.471757132417131,
+      "mape_pct": 8.20530035949522,
+      "rmse_m": 9.393947698398234,
+      "mean_residual_m": 4.471757132417131,
+      "classification": "paper prose: Q > 523.1 cavitating"
+    },
+    {
+      "population": "cavitating",
+      "n_tests": 6,
+      "mae_m": 48.83746195672612,
+      "mape_pct": 40.44978142785256,
+      "rmse_m": 49.447961985941,
+      "mean_residual_m": 48.83746195672612,
+      "classification": "paper prose: Q > 523.1 cavitating"
+    },
+    {
+      "population": "all_tests",
+      "n_tests": 17,
+      "mae_m": 20.1302411880556,
+      "mape_pct": 19.58570544244487,
+      "rmse_m": 30.332776345787924,
+      "mean_residual_m": 20.1302411880556,
+      "classification": "paper prose: Q > 523.1 cavitating"
+    }
+  ],
+  "material_source_issue": {
+    "test_id": "T14",
+    "q_lph": 614.3,
+    "paper_joukowsky_m": 26.68,
+    "reconstructed_joukowsky_m": 69.57220308593914
+  },
+  "time_trace_digitization": "not performed; raster resolution and curve overlap inadequate"
+}

@@ -1,0 +1,4 @@
+celerity_basis,celerity_m_s,two_L_over_c_s,rapid_closure_condition
+paper theoretical,1270.0,0.023968503937007876,t_closure ≤ 2L/c
+minimum paper experimental,1014.67,0.029999901445790258,t_closure ≤ 2L/c
+maximum paper experimental,1255.26,0.024249956184376146,t_closure ≤ 2L/c

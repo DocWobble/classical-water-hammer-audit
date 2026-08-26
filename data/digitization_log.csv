@@ -1,0 +1,3 @@
+figure,quantity,status,value,uncertainty,reason
+Figure 3,time-trace points,not_digitized,,,Raster trace resolution and line overlap do not support defensible quantitative extraction beyond the tabulated values.
+Figure 4,time-trace points,not_digitized,,,Raster trace resolution and overlapping PT1/PT2 curves do not support defensible quantitative extraction of peak timing or period.
