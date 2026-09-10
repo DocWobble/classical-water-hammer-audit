@@ -18,6 +18,8 @@ The audit also identifies one material source-table defect: the second 614.3 L/h
 
 ## Canonical artifacts
 
+- [`portfolio/report.html`](portfolio/report.html) — self-contained, reader-facing portfolio report with interactive charts and source affordances.
+- [`portfolio/artifact.json`](portfolio/artifact.json) — canonical report manifest and bounded evidence snapshot used to generate the HTML.
 - [`water_hammer_regime_audit.ipynb`](water_hammer_regime_audit.ipynb) — executed, reader-facing analysis and primary deliverable.
 - [`data/published_tests.csv`](data/published_tests.csv) — canonical literal machine-readable transcription of Table 1.
 - [`data/analysis_results.csv`](data/analysis_results.csv) — reconstructed inputs, predictions, residuals, and matching diagnostics.
@@ -43,6 +45,15 @@ python -m venv .venv
 ```
 
 The executed notebook regenerates the analysis CSV, audit CSV, result tables, JSON finding record, and all figures. `requirements.txt` is the pinned dependency record.
+
+To rebuild the portable portfolio report after regenerating the analysis:
+
+```bash
+.venv/bin/python scripts/build_portfolio_report.py
+node /home/director/.codex/plugins/cache/openai-curated-remote/data-analytics/0.2.8-13ceeea1f599/skills/build-report/scripts/deliver_portable_artifact.mjs \
+  --input portfolio/artifact.json \
+  --output portfolio/report.html
+```
 
 ## Model boundary
 
