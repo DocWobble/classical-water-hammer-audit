@@ -155,7 +155,6 @@ source_results = {
 source_paper = {
     "id": "source_paper",
     "label": "Puntorieri, Barbaro & Fiamma (2017), Table 1",
-    "path": "sources/Puntorieri_Barbaro_Fiamma_2017_IJCIET.pdf",
     "href": "https://iaeme.com/MasterAdmin/Journal_uploads/IJCIET/VOLUME_8_ISSUE_9/IJCIET_08_09_115.pdf",
 }
 source_audit = {
