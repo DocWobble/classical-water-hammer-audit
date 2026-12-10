@@ -37,7 +37,7 @@ cells.append(nbf.v4.new_markdown_cell(r"""
 
 **Question.** Given only the reported geometry, flow conditions, propagation speed, and classical water-hammer equation, can the copper-pipe transient measurements be reproduced, and where does that prediction stop working?
 
-**Primary source.** P. Puntorieri, G. Barbaro, and V. Fiamma, “Experimental Study of the Transient Flow with Cavitation in a Copper Pipe System,” *International Journal of Civil Engineering and Technology* 8(9), 2017, 1035–1041. The preserved publisher PDF is in `sources/`; Table 1 is on PDF page 3 (journal page 1037).
+**Primary source.** P. Puntorieri, G. Barbaro, and V. Fiamma, “Experimental Study of the Transient Flow with Cavitation in a Copper Pipe System,” *International Journal of Civil Engineering and Technology* 8(9), 2017, 1035–1041. The publisher PDF is linked in `docs/source_acquisition.md`, along with its acquisition checksum; Table 1 is on PDF page 3 (journal page 1037).
 
 ### Key Assumptions
 
