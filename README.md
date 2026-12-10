@@ -48,13 +48,14 @@ python -m venv .venv
 
 The executed notebook regenerates the analysis CSV, audit CSV, result tables, JSON finding record, and all figures. `requirements.txt` is the pinned dependency record.
 
-To regenerate the report's evidence manifest after running the analysis:
+To regenerate the standalone report after running the analysis:
 
 ```bash
 .venv/bin/python scripts/build_portfolio_report.py
+.venv/bin/python scripts/render_portfolio.py
 ```
 
-The prebuilt HTML report is included. Regenerating that HTML from the manifest also requires the original external portable-artifact renderer, which is not bundled here. The numerical audit and notebook do not depend on it.
+The prebuilt HTML report and its renderer are included. The renderer uses the standard library and embeds the evidence manifest; the resulting report opens offline in a browser without dependencies.
 
 ## Model boundary
 
