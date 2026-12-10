@@ -16,7 +16,7 @@ ResearchGate is not used as authority for any experimental value. Its author-upl
 
 ## Preserved source artifact
 
-The publicly served publisher PDF was acquired on 2026-08-25 and preserved at:
+The publicly served publisher PDF was acquired on 2026-08-25 and originally preserved at the following historical path (not distributed in the current release tree; download the publisher PDF linked above to verify the checksum):
 
 `sources/Puntorieri_Barbaro_Fiamma_2017_IJCIET.pdf`
 
