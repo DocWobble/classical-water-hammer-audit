@@ -30,7 +30,7 @@ The audit also identifies one material source-table defect: the second 614.3 L/h
 - [`results/threshold_classification_sensitivity.csv`](results/threshold_classification_sensitivity.csv) — inclusive/exclusive boundary robustness check.
 - [`figures/`](figures/) — five figures in 300-dpi PNG and vector PDF formats.
 - [`docs/source_acquisition.md`](docs/source_acquisition.md) — acquisition, checksum, transcription provenance, and source limitations.
-- [`sources/Puntorieri_Barbaro_Fiamma_2017_IJCIET.pdf`](sources/Puntorieri_Barbaro_Fiamma_2017_IJCIET.pdf) — preserved publisher PDF; copyright remains with IAEME.
+- [Publisher PDF](https://iaeme.com/MasterAdmin/Journal_uploads/IJCIET/VOLUME_8_ISSUE_9/IJCIET_08_09_115.pdf) — obtain from the publisher. The acquisition record preserves its checksum. The publisher's PDF is not redistributed in the current release tree; historical Git revisions and the original notebook may reference its former local path.
 
 The CSV is the canonical numerical input. The table reproduced in the acquisition note is human-readable provenance, not a competing data source.
 
