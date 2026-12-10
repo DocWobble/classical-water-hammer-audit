@@ -2,6 +2,8 @@
 
 Independent replication and regime-boundary audit of the 17 transient tests reported by Puntorieri, Barbaro, and Fiamma (2017).
 
+**Start here:** [interactive portfolio report](portfolio/report.html) (download and open in a browser) or the [executed analysis notebook](water_hammer_regime_audit.ipynb). The numerical inputs, outputs and tests are included for independent review.
+
 ## Result
 
 The result is **Outcome A**: the compact Joukowsky model reproduces the intended noncavitating regime, then departs systematically at the reported cavitation boundary.
@@ -46,14 +48,13 @@ python -m venv .venv
 
 The executed notebook regenerates the analysis CSV, audit CSV, result tables, JSON finding record, and all figures. `requirements.txt` is the pinned dependency record.
 
-To rebuild the portable portfolio report after regenerating the analysis:
+To regenerate the report's evidence manifest after running the analysis:
 
 ```bash
 .venv/bin/python scripts/build_portfolio_report.py
-node /home/director/.codex/plugins/cache/openai-curated-remote/data-analytics/0.2.8-13ceeea1f599/skills/build-report/scripts/deliver_portable_artifact.mjs \
-  --input portfolio/artifact.json \
-  --output portfolio/report.html
 ```
+
+The prebuilt HTML report is included. Regenerating that HTML from the manifest also requires the original external portable-artifact renderer, which is not bundled here. The numerical audit and notebook do not depend on it.
 
 ## Model boundary
 
